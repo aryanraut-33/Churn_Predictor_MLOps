@@ -1,0 +1,5 @@
+[core]
+    remote = s3_store
+['remote "s3_store"']
+    url = s3://churn-mlops-data-aryan-2025/churn_data
+    profile = default
